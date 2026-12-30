@@ -25,7 +25,7 @@ except ImportError:
     sys.path.insert(0, str(parent_dir))
     from models import ModelFactory
 
-app = FastAPI(title="Anno-Mage API", version="1.0.0")
+app = FastAPI(title="Anno-Mage API", version="2.1.0")
 
 # CORS middleware for frontend communication
 app.add_middleware(
